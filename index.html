@@ -1,20 +1,232 @@
-<!doctype html>
-<html lang="fa" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>یاشار دیزاین | Yashar Design</title>
-    <meta name="description" content="یاشار دیزاین — شریک خلاق شما در مسیر دیجیتال. طراحی سایت، لوگو، پاورپوینت، پادکست و بیشتر." />
-    <meta property="og:image" content="https://bolt.new/static/og_default.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://bolt.new/static/og_default.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>یاشار دیزاین | انتقال به آدرس جدید</title>
+    <!-- بارگذاری Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- بارگذاری فونت وزیرمتن برای نمایش زیبای متون فارسی -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <!-- پیکربندی فونت و انیمیشن‌های سفارشی در Tailwind -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+                    },
+                    animation: {
+                        'blob': 'blob 7s infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans min-h-screen flex items-center justify-center p-4 relative overflow-hidden selection:bg-indigo-500 selection:text-white">
+
+    <!-- پس‌زمینه گرافیکی با افکت نورپردازی متحرک -->
+    <div class="fixed inset-0 w-full h-full pointer-events-none overflow-hidden z-0">
+        <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-indigo-600/20 rounded-full mix-blend-screen filter blur-3xl animate-blob"></div>
+        <div class="absolute top-[20%] right-[-10%] w-96 h-96 bg-purple-600/20 rounded-full mix-blend-screen filter blur-3xl animate-blob" style="animation-delay: 2s;"></div>
+        <div class="absolute bottom-[-10%] left-[20%] w-96 h-96 bg-cyan-600/20 rounded-full mix-blend-screen filter blur-3xl animate-blob" style="animation-delay: 4s;"></div>
+        <!-- شبکه نقطه‌ای ظریف در پس‌زمینه -->
+        <div class="absolute inset-0 bg-[radial-gradient(#ffffff12_1px,transparent_1px)] [background-size:24px_24px]"></div>
+    </div>
+
+    <!-- کارت اصلی با افکت شیشه‌ای (Glassmorphism) -->
+    <main class="relative z-10 w-full max-w-2xl bg-slate-900/70 backdrop-blur-2xl border border-slate-800/80 rounded-3xl p-6 sm:p-10 md:p-12 shadow-[0_0_50px_-12px_rgba(79,70,229,0.25)] transition-all duration-500">
+        
+        <!-- بخش لوگو و عنوان برند -->
+        <div class="flex flex-col items-center text-center mb-8">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-tr from-indigo-600 to-purple-600 p-0.5 shadow-lg shadow-indigo-500/30 mb-5 flex items-center justify-center transform hover:scale-105 transition-transform duration-300">
+                <div class="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center">
+                    <!-- آیکون گرافیکی برند -->
+                    <svg class="w-9 h-9 sm:w-11 sm:h-11 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                    </svg>
+                </div>
+            </div>
+            
+            <span class="px-3.5 py-1 rounded-full text-xs font-medium bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 mb-3">
+                به‌روزرسانی زیرساخت و آدرس وب‌سایت
+            </span>
+            
+            <h1 class="text-xl sm:text-2xl md:text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-200 to-indigo-200 leading-relaxed">
+                یاشار دیزاین جهت خدمات بهتر به لینک زیر منتقل شده است:
+            </h1>
+        </div>
+
+        <!-- کادر خاص و بزرگ نمایش لینک -->
+        <div class="relative group mb-8">
+            <!-- هاله نوری دور کادر هنگام هاور -->
+            <div class="absolute -inset-0.5 bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500"></div>
+            
+            <div class="relative flex flex-col sm:flex-row items-center justify-between gap-4 bg-slate-950/90 border border-slate-700/80 rounded-2xl p-4 sm:p-5">
+                <!-- لینک با فونت خوانا و چپ‌به‌راست -->
+                <div class="w-full overflow-x-auto text-center sm:text-left py-1" dir="ltr">
+                    <a href="https://yashar-design.onrender.com" id="target-link" class="font-mono text-base sm:text-xl md:text-2xl font-bold text-indigo-400 hover:text-indigo-300 transition-colors tracking-wide select-all">
+                        https://yashar-design.onrender.com
+                    </a>
+                </div>
+
+                <!-- دکمه کپی کردن لینک -->
+                <button type="button" onclick="copyLink()" id="copy-btn" class="w-full sm:w-auto shrink-0 flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 text-slate-200 text-sm font-medium border border-slate-700 transition-all active:scale-95 cursor-pointer" title="کپی کردن لینک">
+                    <svg id="copy-icon" class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                    </svg>
+                    <span id="copy-text">کپی لینک</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- بخش دکمه انتقال دستی -->
+        <div class="flex flex-col items-center gap-6">
+            <a href="https://yashar-design.onrender.com" id="redirect-btn" class="w-full sm:w-auto min-w-[260px] group relative inline-flex items-center justify-center gap-3 px-8 py-4 text-base sm:text-lg font-bold text-white bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 rounded-2xl shadow-lg shadow-indigo-600/30 hover:shadow-indigo-500/50 transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0">
+                <span>انتقال به سایت جدید</span>
+                <!-- آیکون فلش به سمت چپ (مناسب زبان فارسی) -->
+                <svg class="w-5 h-5 transform group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+                </svg>
+            </a>
+
+            <!-- بخش شمارشگر معکوس و نوار پیشرفت -->
+            <div class="w-full max-w-md bg-slate-950/60 border border-slate-800/80 rounded-2xl p-4">
+                <div class="flex items-center justify-between text-sm text-slate-400 mb-2.5">
+                    <span class="flex items-center gap-2">
+                        <span class="relative flex h-2.5 w-2.5">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                        </span>
+                        انتقال خودکار تا
+                    </span>
+                    <span class="font-bold text-slate-200">
+                        <span id="countdown-number" class="text-indigo-400 text-lg mx-1 font-mono">5</span> ثانیه دیگر
+                    </span>
+                </div>
+                
+                <!-- نوار پیشرفت (Progress Bar) -->
+                <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden" dir="ltr">
+                    <div id="progress-bar" class="h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full transition-all duration-1000 ease-linear" style="width: 100%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- فوتر کوچک -->
+        <footer class="mt-8 pt-6 border-t border-slate-800/60 text-center text-xs text-slate-500">
+            تمامی حقوق برای <span class="text-slate-400 font-semibold">یاشار دیزاین</span> محفوظ است. لطفاً آدرس جدید را در مرورگر خود ذخیره (Bookmark) کنید.
+        </footer>
+    </main>
+
+    <!-- پیام اعلان (Toast) برای نمایش وضعیت کپی شدن لینک -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2.5 px-5 py-3 rounded-xl bg-emerald-950/90 border border-emerald-500/40 text-emerald-200 text-sm font-medium shadow-2xl opacity-0 pointer-events-none transition-all duration-300 transform translate-y-4">
+        <svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+        </svg>
+        <span>لینک با موفقیت در حافظه کپی شد!</span>
+    </div>
+
+    <!-- اسکریپت مدیریت شمارشگر معکوس، انتقال خودکار و کپی لینک -->
+    <script>
+        // آدرس مقصد
+        const TARGET_URL = "https://yashar-design.onrender.com";
+        const TOTAL_SECONDS = 5;
+        let remainingSeconds = TOTAL_SECONDS;
+
+        // دریافت المان‌های صفحه
+        const countdownEl = document.getElementById('countdown-number');
+        const progressBarEl = document.getElementById('progress-bar');
+
+        // تابع انجام انتقال
+        function performRedirect() {
+            try {
+                window.location.replace(TARGET_URL);
+            } catch (error) {
+                window.location.href = TARGET_URL;
+            }
+        }
+
+        // راه‌اندازی تایمر معکوس پس از بارگذاری کامل صفحه
+        window.addEventListener('DOMContentLoaded', () => {
+            // شروع انیمیشن نوار پیشرفت بلافاصله پس از رندر اولیه
+            requestAnimationFrame(() => {
+                progressBarEl.style.width = `${((remainingSeconds - 1) / TOTAL_SECONDS) * 100}%`;
+            });
+
+            const timerInterval = setInterval(() => {
+                remainingSeconds--;
+
+                if (remainingSeconds > 0) {
+                    countdownEl.textContent = remainingSeconds;
+                    // محاسبه درصد باقی‌مانده برای نوار پیشرفت
+                    const percentage = ((remainingSeconds - 1) / TOTAL_SECONDS) * 100;
+                    progressBarEl.style.width = `${Math.max(0, percentage)}%`;
+                } else {
+                    countdownEl.textContent = "0";
+                    progressBarEl.style.width = "0%";
+                    clearInterval(timerInterval);
+                    performRedirect();
+                }
+            }, 1000);
+        });
+
+        // تابع کپی کردن لینک با پشتیبانی کامل در محیط‌های مختلف (از جمله iframe)
+        function copyLink() {
+            const tempInput = document.createElement('input');
+            tempInput.value = TARGET_URL;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            tempInput.setSelectionRange(0, 99999);
+
+            try {
+                document.execCommand('copy');
+                showCopyFeedback();
+            } catch (err) {
+                console.error('خطا در کپی کردن لینک:', err);
+            } finally {
+                document.body.removeChild(tempInput);
+            }
+        }
+
+        // نمایش بازخورد بصری پس از کپی شدن لینک
+        function showCopyFeedback() {
+            const copyText = document.getElementById('copy-text');
+            const copyIcon = document.getElementById('copy-icon');
+            const toast = document.getElementById('toast');
+
+            // تغییر متن و آیکون دکمه
+            copyText.textContent = "کپی شد!";
+            copyIcon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>`;
+            copyIcon.classList.remove('text-indigo-400');
+            copyIcon.classList.add('text-emerald-400');
+
+            // نمایش پیام Toast
+            toast.classList.remove('opacity-0', 'translate-y-4');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            // بازگرداندن حالت اولیه پس از ۲.۵ ثانیه
+            setTimeout(() => {
+                copyText.textContent = "کپی لینک";
+                copyIcon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>`;
+                copyIcon.classList.remove('text-emerald-400');
+                copyIcon.classList.add('text-indigo-400');
+
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', 'translate-y-4');
+            }, 2500);
+        }
+    </script>
+</body>
 </html>
